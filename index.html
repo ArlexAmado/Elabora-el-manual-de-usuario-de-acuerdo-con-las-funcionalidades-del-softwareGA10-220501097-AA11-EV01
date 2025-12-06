@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual de Usuario | MuckSena</title>
+    <!-- Google Fonts: Outfit para un look moderno -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Iconos -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="manual.css">
+</head>
+<body>
+
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">MuckSena <span>Docs</span></a>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#general">Generalidades</a></li>
+                <li><a href="#login" class="active">Inicio de Sesión</a></li>
+                <li><a href="#flujos">Flujos</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="inicio" class="hero">
+        <div class="container">
+            <h1>Manual de Usuario</h1>
+            <p class="subtitle">Guía oficial para el uso y navegación de la plataforma MuckSena.</p>
+            <a href="#login" class="btn-primary">Ir al Paso a Paso <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </header>
+
+    <!-- Sección 1: Generalidades (Requisito: Funciones y Descripción) -->
+    <section id="general" class="section">
+        <div class="container">
+            <h2 class="section-title">Visión General del Sistema</h2>
+            <p class="section-desc">MuckSena es una plataforma integral diseñada para la gestión educativa. A continuación se describen sus componentes principales.</p>
+            
+            <div class="grid-3">
+                <div class="card">
+                    <i class="fas fa-layer-group icon"></i>
+                    <h3>Gestión de Cursos</h3>
+                    <p>Administración completa de la oferta académica y asignación de instructores.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-users icon"></i>
+                    <h3>Usuarios</h3>
+                    <p>Control de roles para aprendices, instructores y administrativos.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-chart-line icon"></i>
+                    <h3>Reportes</h3>
+                    <p>Visualización de métricas y seguimiento del progreso formativo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección 2: Inicio de Sesión (Requisito: Instrucciones de Ingreso) -->
+    <section id="login" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Inicio de Sesión</h2>
+            <p class="section-desc">Siga estos pasos para ingresar a la plataforma de manera segura.</p>
+
+            <div class="step-list">
+                <!-- Paso 1 -->
+                <div class="step-item">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Acceso a la Plataforma</h3>
+                        <p>Abra su navegador web preferido e ingrese la dirección URL del sistema.</p>
+                        <div class="step-image">
+                            <a href="inicio.png" target="_blank">
+                                <img src="inicio.png" alt="Pantalla de Bienvenida / URL">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Paso 2 -->
+                <div class="step-item">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Registro/Inicio de sesión</h3>
+                        <p>Ubique el formulario de ingreso. Digite su <strong>Correo Electrónico</strong>  y su <strong>Contraseña</strong>.</p>
+                        <div class="alert-box">
+                            <i class="fas fa-info-circle"></i>
+                            <p>Nota: Use contraseñas seguras.</p>
+                        </div>
+                       <div class="step-image">
+                            <a href="register.png" target="_blank">
+                                <img src="register.png" alt="Registro de Usuario">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Paso 3 -->
+                <div class="step-item">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Validación y Acceso</h3>
+                        <p>Haga clic en el botón <strong>"Inicia Sesión"</strong>. Si los datos son correctos, será redirigido al Panel Principal (Dashboard).</p>
+                        <div class="step-image">
+                            <a href="login.png" target="_blank">
+                                <img src="login.png" alt="Inicio de Sesión">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección 3: Flujos y Consultas (Requisito: Flujos de trabajo) -->
+    <section id="flujos" class="section">
+        <div class="container">
+            <h2 class="section-title">Flujos de Trabajo y Consultas</h2>
+            <p class="section-desc">Guía rápida para las operaciones más comunes.</p>
+
+            <div class="accordion">
+                <details open>
+                    <summary>¿Cómo consultar mis cursos?</summary>
+                    <div class="details-content">
+                        <p>Diríjase al menú lateral y seleccione "Mis Cursos". Allí verá la lista de formaciones activas.</p>
+                       <div class="step-image">
+                            <a href="curso.png" target="_blank">
+                                <img src="curso.png" alt="Mis cursos">
+                            </a>
+                        </div>
+                    </div>
+                </details>
+                <details>
+                    <summary>¿Cómo actualizar mi perfil?</summary>
+                    <div class="details-content">
+                        <p>Haga clic en su avatar en la esquina superior derecha y seleccione "Perfil".</p>
+                    </div>
+                </details>
+                <details>
+                    <summary>Recuperación de Contraseña</summary>
+                    <div class="details-content">
+                        <p>En el login, use la opción "¿Olvidó su contraseña?" y siga las instrucciones del correo.</p>
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 MuckSena. Todos los derechos reservados.</p>
+            <p class="small">Evidencia GA10-220501097-AA11-EV01</p>
+            <p class="small">Arlex Amado 2885525 Sena(2025)</p>
+        </div>
+    </footer>
+
+</body>
+</html>
